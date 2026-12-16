@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Clockwork &amp; Casserole • A Barnaby Pip Adventure</title>
+<style>/*STYLE*/</style>
+<!-- /*FONTS*/ -->
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<path id="flourish" d="M5 26 Q21 15 37 22 Q69 37 100 19 C132 1 152 6 152 18 C152 33 129 30 134 19 C137 13 145 16 142 21 M5 26 Q29 18 58 20 Q86 22 107 10 M68 29 Q89 32 114 20 Q120 17 124 22 Q108 22 101 27 Q78 37 68 29Z"/>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4 Q6 2 8 3 L21 11 Q23 12 21 13 L8 21 Q6 22 6 20Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6 Q7 3 2 4 V19 Q7 18 12 21 Q17 18 22 19 V4 Q17 3 12 6 V21M5 9l4 1M5 13l4 1M19 9l-4 1M19 13l-4 1"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9H7L12 4V20L7 15H3Z" fill="currentColor"/><path d="M16 8Q20 12 16 16M19 5Q26 12 19 19"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9H7L12 4V20L7 15H3Z" fill="currentColor"/><path d="M16 9L22 15M22 9L16 15"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M4 10V4H10 M14 4H20V10 M20 14V20H14 M10 20H4V14"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M3 6H21M3 12H21M3 18H21"/></symbol>
+<symbol id="bulb" viewBox="0 0 24 24"><path d="M10 22H14M9 19H15M9 16C9 13 5 13 5 8A7 7 0 0 1 19 8C19 13 15 13 15 16ZM10 8L12 10L14 8M12 10V15"/></symbol>
+<symbol id="eye" viewBox="0 0 24 24"><path d="M1 12Q12 -4 23 12Q12 28 1 12Z"/><circle cx="12" cy="12" r="4"/></symbol>
+</defs></svg>
+<div id="home">
+  <img id="painting" alt="">
+  <div id="sparks"></div>
+  <div id="mast">
+    <div class="overline"><i></i>A Barnaby Pip Adventure<i></i></div>
+    <h1><span>Clockwork</span><em><svg viewBox="0 0 160 40"><use href="#flourish"/></svg><b>&amp;</b><svg viewBox="0 0 160 40"><use href="#flourish"/></svg></em><span>Casserole</span></h1>
+    <div id="startButtons">
+      <button class="plate gold" id="start"><svg><use href="#play"/></svg><span>New Game</span></button>
+      <button class="plate" id="instructions"><svg><use href="#book"/></svg>How to Play</button>
+      <button id="restart" hidden>Start a new game</button>
+    </div>
+  </div>
+</div>
+<main id="stage" hidden aria-label="Adventure">
+  <div id="room"><canvas id="scene" width="1600" height="780"></canvas><div id="targets"></div></div>
+  <div id="location"></div>
+  <div id="belt">
+    <div class="pockets">Coat<br>Pockets</div>
+    <div id="items"></div>
+    <button class="round" id="reveal" title="Show hotspots (H)" aria-label="Show hotspots"><svg><use href="#eye"/></svg></button>
+    <button class="round" id="hint" title="Case notes and hints" aria-label="Case notes and hints"><svg><use href="#bulb"/></svg></button>
+  </div>
+  <div id="tip" hidden></div>
+  <section id="speech" hidden aria-live="polite">
+    <div id="line"><canvas width="270" height="270" id="face"></canvas><div><h2 id="who"></h2><div id="words"></div></div><span id="next">▸</span></div>
+    <div id="answers"></div>
+  </section>
+  <section id="ending" hidden></section>
+</main>
+<nav>
+  <button class="round" id="audio" aria-label="Mute sound"><svg><use href="#sound"/></svg></button>
+  <button class="round" id="fullscreen" title="Full screen" aria-label="Full screen"><svg><use href="#full"/></svg></button>
+  <button class="round" id="pause" title="Game menu" aria-label="Game menu" hidden><svg><use href="#menu"/></svg></button>
+</nav>
+<dialog id="panel"></dialog>
+<script>
+'use strict';
+const gallery=/*ART*/;
+/*GAME*/
+</script>
+</body></html>
